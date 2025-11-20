@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://ledch.ru/photos/LogoLedCh.png" type="image/png">
+    <title>Светодиодные шашки</title>
+    <style>
+    <!--Здесь код css из файла styles1.css-->    {{{cssText}}} 
+    </style>
+    <link href="https://fonts.googleapis.com/css?family=Nunito" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="logo">udivi</div>
+        <div class="theme-switcher">
+            <label class="switch">
+                <input type="checkbox" id="theme-toggle">
+                <span class="slider"></span>
+                <span id="theme-icon">🌙</span>
+            </label>
+        </div>
+    </header>
+    <main>
+        <section class="about-store">
+            <div class="image-frame">
+                <img id="main-image"
+                    src="https://sun9-88.userapi.com/s/v1/ig2/BYOZlVod_36IxB57FL6uVDsRJw6bMDuDBJu84ki50PG3g_hUiKdzcZ2UZJHLvHDrIENJzVyb_VzXwJKLYtQWP6lL.jpg?quality=95&as=32x42,48x64,72x96,108x143,160x212,240x319,360x478,480x637,540x717,640x850,720x956,964x1280&from=bu&cs=964x0"
+                    alt="О магазине">
+                <div class="progress-bar" id="progress-bar">
+                    <div class="progress-bar-fill" id="progress-bar-fill"></div>
+                </div>
+            </div>
+            <div class="about-text">
+                <h2 class="heading"><span>Светодиодные</span> Шашки</h2>
+                <p>udivi — ваш надежный поставщик игр и веселья. </p>
+                <p>Мы предлагаем Вам ознакомиться с нашим проектом светодиодной шахматной доски - шашки с голосовым
+                    управлением. </p>
+                <p>Прямо сейчас Вы можете оставить заявку на покупку устройства, и мы свяжемся с Вами по электронной
+                    почте, когда оно будет готово.</p>
+            </div>
+        </section>
+
+        <!-- Горизонтальный список картинок -->
+        <div class="image-slider">
+            <img class="thumb"
+                src="https://sun9-88.userapi.com/s/v1/ig2/BYOZlVod_36IxB57FL6uVDsRJw6bMDuDBJu84ki50PG3g_hUiKdzcZ2UZJHLvHDrIENJzVyb_VzXwJKLYtQWP6lL.jpg?quality=95&as=32x42,48x64,72x96,108x143,160x212,240x319,360x478,480x637,540x717,640x850,720x956,964x1280&from=bu&cs=964x0"
+                data-index="0">
+            <img class="thumb"
+                src="https://sun9-53.userapi.com/s/v1/ig2/6BojDvAkn42Q7TwMnBgg78Z1oRXyoYXil_Z4DDO23K0ONoqWiwnVio4MBkxcMuzRE_-oP0YHAnYqnb1wK9pvz96R.jpg?quality=95&as=32x42,48x64,72x96,108x143,160x212,240x319,360x478,480x637,540x717,640x850,720x956,964x1280&from=bu&cs=964x0"
+                data-index="1">
+            <img class="thumb"
+                src="https://sun9-18.userapi.com/s/v1/ig2/sJMmzR0sxIj4FyDWVcM5Fhw1d7V1ZgMFZx0u4xi55uAnFCD3u8qvlHuRldvv3ob1e-caRC_xlAie4i6Oha-1gr0g.jpg?quality=95&as=32x32,48x47,72x71,108x106,160x158,240x237,360x355,480x473,540x532,640x631,720x710,907x894&from=bu&cs=907x0"
+                data-index="2">
+        </div>
+
+        <section class="products">
+            <h2>Выберите интересующий продукт</h2>
+            <div class="product-list">
+                <div class="product">
+                    <img src="https://sun9-47.userapi.com/s/v1/ig2/BtoBr1J8lDFjeTtnKhdJ8rvJQtvs5Yi4Z3Cm952yciei8kALtuhfX7H0aWVnNWk6op6HOyMh4LMYPk0PiPPuTzB1.jpg?quality=95&as=32x57,48x85,72x128,108x192,160x284,240x427,360x640,480x853,540x960,640x1138,720x1280&from=bu&cs=720x0"
+                        alt="Просто и со вкусом">
+                    <h3>Светодиодная доска</h3>
+                    <p>Просто и со вкусом</p>
+                    <a href="#order-form" class="order-button">Оставить заявку</a>
+                </div>
+                <div class="product">
+                    <img src="https://sun9-20.userapi.com/s/v1/ig2/hZcBMz04bN1T1nxlc7qnW6XwOtlaWnw7LT24zEsHPIZ3wmtGiNU-oanZTMksiidZAPveM9WQgScZFaA-P4gr_W5s.jpg?quality=95&as=32x57,48x85,72x128,108x192,160x284,240x427,360x640,480x853,540x960,640x1138,720x1280&from=bu&cs=720x0"
+                        alt="Премиальная версия">
+                    <h3>Светодиодная доска Pro</h3>
+                    <p>Премиальная версия</p>
+                    <a href="#order-form" class="order-button">Оставить заявку</a>
+                </div>
+                <div class="product">
+                    <img src="https://sun9-56.userapi.com/s/v1/ig2/XNZePmVfy4M0kmVlIgk9yqkFpWj4zKiZb-I5pCMYaH1Lk3diCGgI6p_VjlJH5A5EZhJSfavbxqK95j88dJ0DHBUm.jpg?quality=95&as=32x57,48x85,72x128,108x192,160x284,240x427,360x640,480x853,540x960,640x1138,720x1280&from=bu&cs=720x0"
+                        alt="Пробная версия">
+                    <h3>Онлайн эмулятор</h3>
+                    <p>Пробная версия</p>
+                    <a href="https://ledch.ru:4220/" class="order-button">Попробовать</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция с преимуществами предзаказа -->
+        <section class="preorder-benefits">
+            <h2>Преимущества предзаказа</h2>
+            <div class="benefits-container">
+                <div class="benefit">
+                    <img src="https://sun9-44.userapi.com/s/v1/ig2/N5IsfKEL5JFqqDFi4SI-B5xEEjRoGGzbc7UfVFCG48psbhn2dHOq9S6O_pMpBm-EWDqMBn99i1bZH0A4IjEP9Twc.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1000x1000&from=bu&cs=1000x0"
+                        alt="Быстрая доставка">
+                    <h3>Быстрая доставка</h3>
+                    <p>Получите Светодиодную Доску одним из первых.</p>
+                </div>
+                <div class="benefit">
+                    <img src="https://sun9-78.userapi.com/s/v1/ig2/abIAvd8m8uchYLrhdcH_zpQfyQubqHjCBwqFHmwEjK6akp6rcjPTFGZ9q7psKlVP1eRqRxcsAeuBgeRfcnsWJ_YO.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1000x1000&from=bu&cs=1000x0"
+                        alt="Лучшая цена">
+                    <h3>Лучшая цена</h3>
+                    <p>Гарантия самой выгодной цены на предзаказ.</p>
+                </div>
+                <div class="benefit">
+                    <img src="https://sun9-32.userapi.com/s/v1/ig2/HJ3zdiYthJJTno7tCrGb95w1Tjp5ys5hiLsElsScMm0p_fhYgiOXh_eGzUIKOqcw8kkFgCD4L5F27aK3nfdvnAXK.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1000x1000&from=bu&cs=1000x0"
+                        alt="Подарки">
+                    <h3>Подарки</h3>
+                    <p>Эксклюзивные аксессуары за предзаказ.</p>
+                </div>
+                <div class="benefit">
+                    <img src="https://sun9-28.userapi.com/s/v1/ig2/Yzc6p0FcF6Z9lRBp5MEyKW0Rs9EoXcfsexH7Z_bMlf_gCdZms-TSGCYKYe2ChFuIuHLV2UHepjZQ8uABgWS5VL45.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1000x1000&from=bu&cs=1000x0"
+                        alt="Гарантия">
+                    <h3>Техническое обслуживание</h3>
+                    <p>Бесплатные обновления и сервис.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция с новостями проекта -->
+        <section class="news-section">
+            <h2>Новости нашего проекта</h2>
+            {{{newsSec}}}
+        </section>
+
+        <!-- Секция с формой заявки -->
+        <section id="order-form" class="order-section">
+            <h2>Оставить заявку</h2>
+            <p>Заполните форму, и мы свяжемся с вами для уточнения деталей заказа.</p>
+            <form action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="6281111b-a219-425f-9632-25cfbef6e55a">
+                <input type="hidden" name="subject" value="Новая заявка с сайта udivi">
+                <input type="hidden" name="from_name" value="Udivi LED Шашки">
+                <input type="hidden" name="replyto" value="%email%">
+
+                <!-- Включите подтверждение на email посетителя -->
+                <input type="hidden" name="autoreply" value="true">
+                <input type="hidden" name="autoreply_message"
+                    value="Здравствуйте! Спасибо за вашу заявку на светодиодные шашки. Мы свяжемся с вами в ближайшее время для уточнения деталей заказа. С уважением, команда udivi">
+                <input type="hidden" name="autoreply_subject" value="Подтверждение заявки - Udivi LED Шашки">
+
+                <input type="text" name="name" placeholder="Ваше имя" required>
+                <input type="email" name="email" placeholder="Ваш email" required>
+                <button type="submit" class="btn" name="send">Оставить заявку</button>
+            </form>
+        </section>
+
+        <div id="feedbackP">
+            <div id="feedbackButton">
+                Контакты
+            </div>
+            <iframe id="feedBackIframe" src="https://ledch.ru:1883/contacts" scrolling="no" frameborder="yes">
+            </iframe>
+        </div>
+
+        <!-- Окно с информацией о куки -->
+        <div id="cookieConsent" class="cookie-consent">
+            <div class="cookie-content">
+                <p>Мы используем файлы cookie для улучшения работы сайта. Продолжая использование сайта, вы соглашаетесь
+                    с этим.
+                </p>
+                <button id="cookieAccept" class="cookie-btn">OK</button>
+            </div>
+        </div>
+
+    </main>
+    <footer>
+        <div class="visitor-counter">
+            <p>Посещений сегодня: {{visitors.today}} | Всего: {{visitors.total}}</p>
+            <p class="privacy-link" id="privacy-trigger">Политика конфиденциальности</p>
+            <p>&copy; <span id="footer-year">2025</span> udivi</p>
+        </div>
+
+        <!-- Окно политики конфиденциальности -->
+        <div id="privacyModal" class="privacy-modal">
+            <div class="privacy-content">
+                <h3>Политика конфиденциальности</h3>
+                <div class="privacy-text">
+                    <p>Сайт ledch.ru не собирает персональные данные пользователей, кроме технической информации,
+                        передаваемой браузером автоматически: IP-адрес, время посещения, тип устройства и браузера.</p>
+                    <p>Эти данные используются исключительно для анализа работы сайта и не передаются третьим лицам.</p>
+                    <p>Сайт не использует формы регистрации, комментариев или платёжные системы.</p>
+                    <p>Данные не идентифицируют конкретных пользователей и не обрабатываются с целью установления
+                        личности.
+                    </p>
+                    <p>В случае возникновения вопросов по обработке данных вы можете связаться по адресу:
+                        kylakov0113@yandex.ru.</p>
+                    <p>Настоящая политика может быть обновлена без предварительного уведомления.</p>
+                </div>
+                <button id="privacyClose" class="privacy-close">Закрыть</button>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // --- Плавное переключение картинок ---
+        let images = ["https://sun9-88.userapi.com/s/v1/ig2/BYOZlVod_36IxB57FL6uVDsRJw6bMDuDBJu84ki50PG3g_hUiKdzcZ2UZJHLvHDrIENJzVyb_VzXwJKLYtQWP6lL.jpg?quality=95&as=32x42,48x64,72x96,108x143,160x212,240x319,360x478,480x637,540x717,640x850,720x956,964x1280&from=bu&cs=964x0", "https://sun9-53.userapi.com/s/v1/ig2/6BojDvAkn42Q7TwMnBgg78Z1oRXyoYXil_Z4DDO23K0ONoqWiwnVio4MBkxcMuzRE_-oP0YHAnYqnb1wK9pvz96R.jpg?quality=95&as=32x42,48x64,72x96,108x143,160x212,240x319,360x478,480x637,540x717,640x850,720x956,964x1280&from=bu&cs=964x0", "https://sun9-18.userapi.com/s/v1/ig2/sJMmzR0sxIj4FyDWVcM5Fhw1d7V1ZgMFZx0u4xi55uAnFCD3u8qvlHuRldvv3ob1e-caRC_xlAie4i6Oha-1gr0g.jpg?quality=95&as=32x32,48x47,72x71,108x106,160x158,240x237,360x355,480x473,540x532,640x631,720x710,907x894&from=bu&cs=907x0"];
+        window.currentIndex = 0;
+        let interval;
+        let progressInterval;
+        const progressBar = document.getElementById('progress-bar');
+        const progressBarFill = document.getElementById('progress-bar-fill');
+        const totalTime = 5000; // 5 секунд
+        let isAutoSwitching = true;
+        let resumeTimer = null;
+
+        let startX = 0;
+        let active = 0;
+        let isDown = false;
+        const speedDrag = -0.1;
+
+        const getZindex = (array, index) => {
+            return array.map((_, i) => (index === i) ? array.length : array.length - Math.abs(index - i));
+        };
+
+        const initCarousel = () => {
+            const carousel = document.querySelector('.carousel');
+            const $items = document.querySelectorAll('.carousel-item');
+            let progress = 10 * $items.length / 2;
+
+            // Функция для обновления активного состояния
+            const updateActiveState = (activeIndex) => {
+                $items.forEach((item, index) => {
+                    if (index === activeIndex) {
+                        item.classList.add('active');
+                    } else {
+                        item.classList.remove('active');
+                    }
+                });
+            };
+
+            const displayItems = (item, index, active) => {
+                const zIndex = getZindex([...$items], active)[index];
+                item.style.setProperty('--zIndex', zIndex);
+                item.style.setProperty('--active', (index - active) / $items.length);
+                item.style.setProperty('--items', $items.length);
+            };
+
+            const animate = () => {
+                progress = Math.max(0, Math.min(progress, $items.length * 10));
+                active = Math.floor(progress / ($items.length * 10) * ($items.length - 1));
+                $items.forEach((item, index) => displayItems(item, index, active));
+
+                // Обновляем активное состояние
+                updateActiveState(active);
+            };
+
+            animate();
+
+            $items.forEach((item, i) => {
+                item.addEventListener('click', () => {
+                    progress = (i / $items.length) * $items.length * 10 + 10;
+                    animate();
+                });
+            });
+
+            const handleMouseMove = (e) => {
+                if (!isDown) return;
+                const x = e.clientX || (e.touches && e.touches[0].clientX) || 0;
+                const mouseProgress = (x - startX) * speedDrag;
+                progress = progress + mouseProgress;
+                startX = x;
+                animate();
+            };
+
+            const handleMouseDown = e => {
+                isDown = true;
+                startX = e.clientX || (e.touches && e.touches[0].clientX) || 0;
+            };
+
+            const handleMouseUp = () => {
+                isDown = false;
+            };
+
+            if (carousel) {
+                carousel.addEventListener('mousedown', handleMouseDown);
+                carousel.addEventListener('mousemove', handleMouseMove);
+                carousel.addEventListener('mouseup', handleMouseUp);
+                carousel.addEventListener('touchstart', handleMouseDown);
+                carousel.addEventListener('touchmove', handleMouseMove);
+                carousel.addEventListener('touchend', handleMouseUp);
+            }
+        };
+
+        // Инициализация карусели после загрузки DOM
+        document.addEventListener('DOMContentLoaded', function () {
+            initCarousel();
+        });
+
+        // Единая функция для обработки кликов по миниатюрам
+        function handleThumbClick(event) {
+            const thumb = event.currentTarget;
+            const index = parseInt(thumb.getAttribute('data-index'));
+            clearInterval(interval);
+            clearInterval(progressInterval);
+            clearTimeout(resumeTimer);
+            showImageByIndex(index);
+        }
+
+        // Назначаем обработчики для всех миниатюр после загрузки DOM
+        document.addEventListener('DOMContentLoaded', function () {
+            const thumbs = document.querySelectorAll('.thumb');
+            thumbs.forEach(thumb => {
+                // Убираем старые обработчики onclick и добавляем новый
+                thumb.removeAttribute('onclick');
+                thumb.addEventListener('click', handleThumbClick);
+            });
+        });
+
+        function showImageByIndex(imgIndex) {
+            const index = parseInt(imgIndex);
+            if (index >= 0 && index < images.length) {
+                // Останавливаем все таймеры
+                clearInterval(interval);
+                clearInterval(progressInterval);
+                clearTimeout(resumeTimer);
+                isAutoSwitching = false;
+
+                // Скрываем прогресс-бар
+                progressBar.style.display = 'none';
+
+                // Устанавливаем выбранную картинку
+                document.getElementById("main-image").src = images[index];
+
+                // Обновляем глобальный индекс
+                window.currentIndex = index;
+
+                // Обновляем активную картинку в слайдере
+                updateActiveThumbByIndex(index);
+
+                // Запускаем таймер для возобновления автоматического переключения
+                startResumeTimer();
+            }
+        }
+
+        function updateActiveThumbByIndex(currentIndex) {
+            // Убираем выделение со всех картинок
+            const thumbs = document.querySelectorAll('.thumb');
+            thumbs.forEach(thumb => {
+                thumb.classList.remove('active');
+            });
+
+            // Добавляем выделение активной картинке по индексу
+            const activeThumb = document.querySelector(`.thumb[data-index="${currentIndex}"]`);
+            if (activeThumb) {
+                activeThumb.classList.add('active');
+            }
+
+            window.currentIndex = currentIndex;
+        }
+
+        function startProgressBar() {
+            // Сбрасываем прогресс и показываем бар
+            progressBarFill.style.width = '0%';
+            progressBarFill.style.backgroundColor = 'orangered';
+            progressBar.style.display = 'block';
+
+            let startTime = Date.now();
+
+            // Очищаем предыдущий интервал прогресса
+            clearInterval(progressInterval);
+
+            progressInterval = setInterval(() => {
+                const elapsedTime = Date.now() - startTime;
+                const progress = (elapsedTime / totalTime) * 100;
+
+                if (progress <= 100) {
+                    progressBarFill.style.width = progress + '%';
+                } else {
+                    clearInterval(progressInterval);
+                    progressBar.style.display = 'none';
+                }
+            }, 50);
+        }
+
+        function nextImage() {
+            window.currentIndex = (window.currentIndex + 1) % images.length;
+            document.getElementById("main-image").src = images[window.currentIndex];
+
+            // Обновляем активную картинку
+            updateActiveThumbByIndex(window.currentIndex);
+
+            // Запускаем прогресс-бар после смены картинки 
+            if (isAutoSwitching) {
+                startProgressBar();
+            }
+        }
+
+        function startAutoSwitching() {
+            isAutoSwitching = true;
+
+            // Очищаем все таймеры
+            clearInterval(interval);
+            clearInterval(progressInterval);
+            clearTimeout(resumeTimer);
+
+            const thumbs = document.querySelectorAll('.thumb');
+            thumbs.forEach(thumb => {
+                thumb.classList.remove('active');
+            });
+
+            startProgressBar();
+
+            // Запускаем интервал переключения 
+            interval = setInterval(() => {
+                nextImage();
+            }, totalTime);
+
+            // Устанавливаем активную миниатюру
+            updateActiveThumbByIndex(0);
+        }
+
+        function startResumeTimer() {
+            // Сбрасываем прогресс-бар для 20-секундного таймера
+            progressBar.style.display = 'block';
+            progressBarFill.style.width = '0%';
+            progressBarFill.style.backgroundColor = 'rgba(255, 255, 255, 0.7)';
+
+            const resumeTime = 20000; // 20 секунд
+            let startTime = Date.now();
+
+            // Очищаем предыдущий интервал прогресса
+            clearInterval(progressInterval);
+
+            progressInterval = setInterval(() => {
+                const elapsedTime = Date.now() - startTime;
+                const progress = (elapsedTime / resumeTime) * 100;
+
+                if (progress <= 100) {
+                    progressBarFill.style.width = progress + '%';
+                } else {
+                    clearInterval(progressInterval);
+                    progressBar.style.display = 'none';
+                    progressBarFill.style.backgroundColor = 'orangered';
+                    resumeAutoSwitching();
+                }
+            }, 50);
+
+            // Таймер для возобновления автоматического переключения
+            resumeTimer = setTimeout(() => {
+                clearInterval(progressInterval);
+                progressBar.style.display = 'none';
+                progressBarFill.style.backgroundColor = 'orangered';
+                resumeAutoSwitching();
+            }, resumeTime);
+        }
+
+        function resumeAutoSwitching() {
+            // Возобновляем автоматическое переключение
+            isAutoSwitching = true;
+
+            // Очищаем все таймеры
+            clearInterval(interval);
+            clearInterval(progressInterval);
+            clearTimeout(resumeTimer);
+
+            startProgressBar();
+
+            // Запускаем интервал переключения 
+            interval = setInterval(() => {
+                nextImage();
+            }, totalTime);
+        }
+
+        // Запускаем автоматическое переключение при загрузке страницы
+        document.addEventListener('DOMContentLoaded', function () {
+            startAutoSwitching();
+        });
+
+        // --- Управление темой ---
+        const toggleCheckbox = document.getElementById('theme-toggle');
+        const themeIcon = document.getElementById('theme-icon');
+        const root = document.documentElement;
+        const savedTheme = localStorage.getItem('theme');
+
+        const applyTheme = (theme) => {
+            if (theme === 'dark') {
+                root.classList.add('dark');
+                toggleCheckbox.checked = true;
+                themeIcon.textContent = '☀️';
+            } else {
+                root.classList.remove('dark');
+                toggleCheckbox.checked = false;
+                themeIcon.textContent = '🌙';
+            }
+            localStorage.setItem('theme', theme);
+        };
+
+        // Применяем сохраненную тему или системные настройки
+        if (savedTheme) {
+            applyTheme(savedTheme);
+        } else {
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            applyTheme(prefersDark ? 'dark' : 'light');
+        }
+
+        // Обработчик переключения темы
+        toggleCheckbox.addEventListener('change', () => {
+            const theme = toggleCheckbox.checked ? 'dark' : 'light';
+            applyTheme(theme);
+        });
+
+        // Плавный скролл
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener("click", function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute("href"));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 50,
+                        behavior: "smooth"
+                    });
+                }
+            });
+        });
+
+        document.querySelector('form').addEventListener('submit', function (e) {
+            // Можно добавить проверку CAPTCHA если используете
+            const formData = new FormData(this);
+
+            // Показ сообщения о успешной отправке
+            setTimeout(() => {
+                alert('Спасибо за заявку! Письмо с подтверждением отправлено на ваш email.');
+            }, 1000);
+        });
+
+        // Обработка параметров URL для показа сообщения об успехе
+        if (window.location.search.includes('success=true')) {
+            alert('Спасибо за заявку! Письмо с подтверждением отправлено на ваш email.');
+        }
+
+        // --- Управление окном cookie ---
+        document.addEventListener('DOMContentLoaded', function () {
+            const cookieConsent = document.getElementById('cookieConsent');
+            const cookieAccept = document.getElementById('cookieAccept');
+
+            // Проверяем, было ли уже принято соглашение
+            const cookieAccepted = localStorage.getItem('cookieAccepted');
+
+            if (!cookieAccepted) {
+                // Показываем окно через небольшую задержку после загрузки страницы
+                setTimeout(() => {
+                    cookieConsent.style.display = 'block';
+                }, 1000);
+            }
+
+            // Обработчик кнопки принятия
+            cookieAccept.addEventListener('click', function () {
+                localStorage.setItem('cookieAccepted', 'true');
+                cookieConsent.style.display = 'none';
+            });
+        });
+
+        // --- Управление модальным окном политики конфиденциальности ---
+        // --- Управление модальным окном политики конфиденциальности ---
+        document.addEventListener('DOMContentLoaded', function () {
+            const privacyTrigger = document.getElementById('privacy-trigger');
+            const privacyModal = document.getElementById('privacyModal');
+            const privacyClose = document.getElementById('privacyClose');
+
+            // Показ модального окна при клике на ссылку
+            privacyTrigger.addEventListener('click', function () {
+                privacyModal.style.display = 'flex';
+            });
+
+            // Закрытие модального окна по кнопке
+            privacyClose.addEventListener('click', function () {
+                privacyModal.style.display = 'none';
+            });
+
+            // Закрытие модального окна при клике вне его
+            privacyModal.addEventListener('click', function (e) {
+                if (e.target === privacyModal) {
+                    privacyModal.style.display = 'none';
+                }
+            });
+
+            // Закрытие по Escape
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && privacyModal.style.display === 'flex') {
+                    privacyModal.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

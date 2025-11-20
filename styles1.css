@@ -1,0 +1,817 @@
+:root {
+    --bg-color: #f8f8f8;
+    --text-color: #222;
+    --card-bg: #fff;
+    --header-footer-bg: #222;
+    --header-footer-color: white;
+}
+
+:root.dark {
+    --bg-color: #111;
+    --text-color: #eee;
+    --card-bg: #1a1a1a;
+    --header-footer-bg: #fff;
+    --header-footer-color: #000;
+}
+
+/* Общие */
+body {
+    margin: 0;
+    font-family: 'Nunito', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+/* Header/Footer */
+header, footer {
+    background-color: var(--header-footer-bg);
+    color: var(--header-footer-color);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Cookie Consent Styles */
+.cookie-consent {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--card-bg);
+    color: var(--text-color);
+    padding: 15px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    max-width: 90%;
+    width: 400px;
+    border: 1px solid orangered;
+    display: none;
+}
+
+.cookie-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+}
+
+.cookie-content p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.cookie-btn {
+    background: orangered;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+.cookie-btn:hover {
+    background: #e63e00;
+}
+
+/* Privacy Policy Modal Styles */
+.privacy-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+}
+
+.privacy-content {
+    background: var(--card-bg);
+    color: var(--text-color);
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 600px;
+    width: 90%;
+    max-height: 80vh;
+    overflow-y: auto;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+    border: 2px solid orangered;
+    position: relative;
+}
+
+.privacy-content h3 {
+    color: orangered;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.privacy-text {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.privacy-text p {
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.privacy-close {
+    background: orangered;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s;
+    display: block;
+    margin: 0 auto;
+}
+
+.privacy-close:hover {
+    background: #e63e00;
+}
+
+/* Стили для ссылки политики конфиденциальности */
+.privacy-link {
+    cursor: pointer;
+    text-decoration: underline;
+    transition: color 0.3s;
+    margin: 5px 0;
+    font-size: 14px;
+    color: var(--header-footer-color);
+}
+
+.privacy-link:hover {
+    color: orangered;
+}
+
+/* Мобильная версия */
+@media (max-width: 768px) {
+    .privacy-content {
+        padding: 20px;
+        margin: 20px;
+    }
+
+    .privacy-content h3 {
+        font-size: 20px;
+    }
+
+    .privacy-text p {
+        font-size: 13px;
+    }
+
+    .privacy-link {
+        font-size: 13px;
+    }
+}
+
+#privacy-trigger {
+    cursor: pointer;
+    text-decoration: underline;
+    transition: color 0.3s;
+}
+
+#privacy-trigger:hover {
+    color: orangered;
+}
+
+/* Мобильная версия */
+@media (max-width: 768px) {
+    .privacy-content {
+        padding: 20px;
+        margin: 20px;
+    }
+    
+    .privacy-content h3 {
+        font-size: 20px;
+    }
+    
+    .privacy-text p {
+        font-size: 13px;
+    }
+}
+
+/* Мобильная версия */
+@media (max-width: 480px) {
+    .cookie-consent {
+        width: 90%;
+        bottom: 10px;
+    }
+    
+    .cookie-content p {
+        font-size: 13px;
+    }
+}
+
+/* Theme Switcher */
+.theme-switcher {
+    display: flex;
+    align-items: center;
+}
+
+.switch {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.switch input {
+    display: none;
+}
+
+.slider {
+    width: 50px;
+    height: 24px;
+    background-color: #ccc;
+    border-radius: 12px;
+    position: relative;
+    transition: background-color 0.3s;
+}
+
+.slider::before {
+    content: "";
+    position: absolute;
+    height: 20px;
+    width: 20px;
+    left: 2px;
+    bottom: 2px;
+    background-color: white;
+    border-radius: 50%;
+    transition: transform 0.3s;
+}
+
+input:checked + .slider::before {
+    transform: translateX(26px);
+}
+
+input:checked + .slider {
+    background-color: #333;
+}
+
+#theme-icon {
+    font-size: 18px;
+    padding-left: 5px;
+}
+
+/* About Store */
+.about-store {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px;
+    background: var(--bg-color);
+}
+
+/* Медиа-запрос для мобильных устройств */
+@media (max-width: 768px) {
+    .about-store {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+    
+    .image-frame {
+        width: 90%;
+        max-width: 100%;
+        margin-bottom: 20px;
+    }
+    
+    .image-frame img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+.about-store .heading {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: calc(25px + (70 - 25) * ((100vw - 300px) / (1600 - 300)));
+}
+
+.about-store .heading span {
+    color: orangered;
+}
+
+.about-store p {
+    font-size: calc(12px + (20 - 12) * ((100vw - 300px) / (1600 - 300)));
+}
+
+/* Image Frame */
+.image-frame {
+    width: 450px;
+    border: 2px solid orangered;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.image-frame img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Progress Bar */
+.progress-bar {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background-color: rgba(255, 255, 255, 0.3);
+    display: none;
+}
+
+.progress-bar-fill {
+    height: 100%;
+    width: 0%;
+    background-color: orangered;
+    transition: width 0.1s linear;
+}
+
+/* Image Slider */
+.image-slider {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.thumb {
+    width: 100px;
+    margin: 5px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    border-radius: 10px;
+}
+
+.thumb:hover {
+    border: 2px solid orangered;
+}
+
+.thumb.active {
+    border: 2px solid orangered !important;
+}
+
+/* Products */
+.products, .preorder-benefits, .order-section {
+    text-align: center;
+    padding: 50px 20px;
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+.product-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+@media (max-width: 768px) {
+    .product-list {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+.product {
+    background: var(--card-bg);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 250px;
+}
+
+.product img {
+    width: 150px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+.product h3, .benefit h3 {
+    font-size: 20px;
+    color: var(--text-color);
+    height: 48px; /* Добавить фиксированную высоту */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    text-align: center;
+}
+
+.product p, .benefit p {
+    font-size: 16px;
+    color: #666;
+    margin: 20;
+}
+
+/* News Section */
+.news-section {
+    text-align: center;
+    padding: 50px 20px;
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+.news-section h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: var(--text-color);
+}
+
+/* Carousel Styles */
+.carousel {
+    position: relative;
+    z-index: 1;
+    height: 700px; /* Увеличиваем высоту для десктопа */
+    overflow: hidden;
+    pointer-events: none;
+    background-image: linear-gradient(45deg, var(--card-bg), var(--bg-color));
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    background-size: cover;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2), 0 16px 20px rgba(0,0,0,0.2);
+    line-height: 1.3;
+    margin: 20px auto;
+    max-width: 1200px;
+    border-radius: 15px;
+}
+
+/* Десктоп версия */
+.carousel-item {
+    --width: clamp(300px, 35vw, 400px); /* Увеличиваем ширину для десктопа */
+    --height: clamp(450px, 50vw, 500px); /* Увеличиваем высоту для десктопа */
+    --x: calc(var(--active) * 80% * var(--items));
+    --y: calc(var(--active) * 20% * var(--items));
+    --rot: calc(var(--active) * 120deg);
+    opacity: calc(var(--zIndex) / var(--items) * 0.8 + 0.2); /* Изменяем формулу прозрачности */
+    filter: brightness(calc(var(--zIndex) / var(--items) * 0.8 + 0.2)); /* Добавляем затемнение */
+    overflow: hidden;
+    position: absolute;
+    z-index: var(--zIndex);
+    width: var(--width);
+    height: var(--height);
+    margin: calc(var(--height) * -0.5) 0 0 calc(var(--width) * -0.5);
+    border-radius: 10px;
+    top: 50%;
+    left: 50%;
+    user-select: none;
+    transform-origin: 0% 100%;
+    box-shadow: 0 10px 50px 10px rgba(0, 0, 0, 0.5);
+    background: var(--card-bg);
+    pointer-events: all;
+    transform: translate(var(--x), var(--y)) rotate(var(--rot));
+    transition: transform 0.8s cubic-bezier(0, 0.02, 0, 1);
+}
+
+.carousel-item .carousel-box {
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transition: opacity 0.8s cubic-bezier(0, 0.02, 0, 1);
+    opacity: 1 !important;
+    font-family: 'Nunito', sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+.carousel-item .carousel-box:before {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0) 30%, rgba(0, 0, 0, 0) 50%, rgba(0, 0, 0, 0.5));
+}
+
+.carousel-item .carousel-title {
+    position: absolute;
+    z-index: 2;
+    color: #fff;
+    top: 70px; /* Увеличиваем отступ сверху */
+    left: 20px;
+    right: 20px;
+    transition: opacity 0.8s cubic-bezier(0, 0.02, 0, 1);
+    font-size: clamp(18px, 3.5vw, 24px); /* Увеличиваем шрифт */
+    text-shadow: 0 0 12px rgba(0,0,0,0.5), 0 2px 6px rgba(0,0,0,0.7);
+    text-align: center;
+    font-weight: bold;
+    opacity: calc(var(--zIndex) / var(--items) * 0.8 + 0.2); /* Настраиваем прозрачность текста */
+}
+
+.carousel-item .num {
+    position: absolute;
+    z-index: 2;
+    color: #BFE2FF;
+    top: 15px; /* Увеличиваем отступ */
+    left: 20px;
+    transition: opacity 0.8s cubic-bezier(0, 0.02, 0, 1);
+    font-size: clamp(24px, 12vw, 60px); /* Увеличиваем цифры */
+    font-weight: bold;
+    text-shadow: 0 0 12px rgba(0,0,0,0.5), 0 2px 6px rgba(0,0,0,0.7);
+    opacity: calc(var(--zIndex) / var(--items) * 0.8 + 0.2); /* Настраиваем прозрачность текста */
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 55%; /* Немного уменьшаем высоту картинки для большего текстового пространства */
+    object-fit: cover;
+    pointer-events: none;
+}
+
+.news-content {
+    padding: 25px; /* Увеличиваем отступы */
+    background: var(--card-bg);
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    z-index: 2;
+    position: relative;
+    opacity: calc(var(--zIndex) / var(--items) * 0.8 + 0.2); /* Настраиваем прозрачность текста */
+}
+
+.news-content p {
+    color: var(--text-color);
+    font-size: 16px; /* Увеличиваем шрифт текста */
+    margin-bottom: 20px; /* Увеличиваем отступ */
+    line-height: 1.5; /* Улучшаем межстрочный интервал */
+}
+
+.news-link {
+    display: inline-block;
+    padding: 10px 20px; /* Увеличиваем отступы кнопки */
+    background: orangered;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px; /* Увеличиваем шрифт кнопки */
+    transition: background 0.3s;
+    text-align: center;
+    margin-top: auto; /* Прижимаем кнопку к низу */
+}
+
+.news-link:hover {
+    background: #e63e00;
+}
+
+/* Мобильная версия */
+@media (max-width: 768px) {
+    .carousel {
+        height: 650px; /* Увеличиваем высоту карусели для мобильных */
+    }
+    
+    .carousel-item {
+        --width: clamp(250px, 70vw, 320px); /* Увеличиваем ширину для мобильных */
+        --height: clamp(500px, 80vw, 550px); /* Значительно увеличиваем высоту для мобильных */
+    }
+    
+    .carousel-item img {
+        height: 50%; /* Уменьшаем высоту картинки для большего текстового пространства */
+    }
+    
+    .carousel-item .carousel-title {
+        top: 60px;
+        font-size: clamp(16px, 4vw, 20px);
+    }
+    
+    .carousel-item .num {
+        top: 12px;
+        font-size: clamp(22px, 14vw, 50px);
+    }
+    
+    .news-content {
+        padding: 20px;
+    }
+    
+    .news-content p {
+        font-size: 14px;
+        margin-bottom: 15px;
+    }
+    
+    .news-link {
+        padding: 12px 18px; /* Увеличиваем кнопку для удобства нажатия */
+        font-size: 15px;
+    }
+}
+
+/* Еще более мелкие экраны */
+@media (max-width: 480px) {
+    .carousel {
+        height: 600px;
+    }
+    
+    .carousel-item {
+        --height: clamp(480px, 85vw, 520px); /* Дополнительно увеличиваем высоту */
+    }
+    
+    .news-content {
+        padding: 15px;
+    }
+    
+    .news-content p {
+        font-size: 13px;
+        margin-bottom: 12px;
+    }
+    
+    .news-link {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+}
+
+/* Order Button */
+.order-button {
+    margin-top: 10px;
+    padding: 10px 15px;
+    background: orangered;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+.order-button:hover {
+    background: #0056b3;
+}
+
+/* Preorder Benefits */
+.benefits-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.benefit {
+    background: var(--card-bg);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 220px;
+}
+
+.benefit img {
+    width: 60px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+/* Order Form */
+.order-section h2 {
+    font-size: 28px;
+    color: var(--text-color);
+    margin-bottom: 20px;
+}
+
+.order-section p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: var(--text-color);
+}
+
+.order-section form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.order-section input {
+    width: 80%;
+    max-width: 400px;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.order-section button {
+    background: orangered;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.order-section button:hover {
+    background: #0056b3;
+}
+
+/* Feedback Panel */
+#feedbackP {
+    background-color: #f8f8f8;
+    width: 400px;
+    height: 272px;
+    position: fixed;
+    z-index: 50;
+    top: 100%;
+    left: 100%;
+    margin-top: -25px;
+    margin-left: -130px;
+    border: 2px solid;
+    border-radius: 10px;
+    padding: 5px;
+    transition: margin 0.3s linear;
+}
+
+#feedbackP:hover {
+    margin-top: -272px;
+    margin-left: -400px;
+}
+
+#feedbackButton {
+    font-weight: bold;
+    margin-left: 10px;
+    margin-top: -6px;
+    border: 1px solid #717277;
+    border-radius: 0 0 10px 10px;
+    text-align: center;
+    width: 100px;
+    margin-bottom: 5px;
+    color: #FFFFFF;
+    background: #717277;
+}
+
+#feedBackIframe {
+    width: 390px;
+    height: 240px;
+    border: 1px solid;
+}
+
+
+#main-image {
+    transition: opacity 0.5s ease-in-out;
+    opacity: 1;
+}
+
+#main-image.fade-out {
+    opacity: 0;
+}
+
+.visitor-counter {
+    text-align: center;
+    width: 100%;
+    margin: 0 auto;
+    font-size: 14px;
+}
+
+.visitor-counter p {
+    margin: 5px 0;
+}
+
+/* Стили для активной/неактивной кнопки в карусели */
+.carousel-item .news-link {
+    transition: all 0.3s ease;
+}
+
+.carousel-item:not(.active) .news-link {
+    pointer-events: none;
+    opacity: 0.4;
+    background: #666 !important;
+    cursor: not-allowed;
+    transform: scale(0.95);
+}
+
+.carousel-item.active .news-link {
+    pointer-events: all;
+    opacity: 1;
+    background: orangered !important;
+    cursor: pointer;
+    transform: scale(1);
+}
+
+.carousel-item.active .news-link:hover {
+    background: #e63e00 !important;
+    transform: scale(1.05);
+}

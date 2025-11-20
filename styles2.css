@@ -1,0 +1,4 @@
+.contact p{
+    text-align: center;
+    font-size: calc(25px + (70 - 25) * ((100vw - 300px) / (1600 - 300)));
+}
